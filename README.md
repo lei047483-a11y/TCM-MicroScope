@@ -33,6 +33,10 @@ Each domain or split contains one folder per class. Folder and image names use l
 
 Class-level counts are provided in [`CLASS_MAPPING.csv`](CLASS_MAPPING.csv).
 
+## Additional dataset: BZYX-Micro12
+
+BZYX-Micro12 is a separate 12-class collection for fine-grained classification of powdered traditional Chinese medicinal material microscopy images. The documented dataset version contains 1,440 development images and 300 held-out test images (1,740 total). These images are **not** part of the 4,679-image TCM-MicroScope collection summarized above. The dataset card, class counts, image manifest, and empty image-folder structure are provided in [`BZYX-Micro12/`](BZYX-Micro12/README.md); image files are not included in this update and are planned for release after the associated article is accepted and redistribution terms are confirmed.
+
 ## Experimental protocol
 
 - D1 and D2_train are the only domains used for model training and prototype construction.
